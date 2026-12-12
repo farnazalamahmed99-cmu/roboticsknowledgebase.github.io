@@ -120,7 +120,7 @@ To compare such outputs across representations, convert all of them to points an
 Voxels make free space and collision checks easy but cost memory cubically. Point clouds match what sensors produce but have no surface. Meshes are compact and renderable but have fixed topology when learned. Implicit fields offer any resolution and topology at the cost of query time. Each has a natural loss: binary cross-entropy for occupancy, Chamfer distance for points, and Chamfer plus smoothness regularization for meshes. Most robot stacks hold several representations at once, so decide deliberately where the conversions happen and what each one discards.
 
 ## Sources and Figures
-The comparisons and recommendations in this article are the authors' own synthesis; methods and results from the literature are cited in the text and listed under References. All figures were created by the authors for this article, with code written for it, from two public datasets: the Stanford Bunny from the Stanford 3D Scanning Repository [19] and the Redwood RGB-D living-room sample distributed with Open3D [20]. No course data, assignment code, or assignment results are used.
+The comparisons and recommendations in this article are the authors' own synthesis; methods and results from the literature are cited in the text and listed under References. All figures were created by the authors for this article, with code written for it, from two public datasets: the Stanford Bunny from the Stanford 3D Scanning Repository [19] and the Redwood RGB-D living-room sample distributed with Open3D [20].
 
 ## See Also
 - [Deep Learning Techniques for 3D Datasets](/wiki/machine-learning/deep-learning-techniques-for-3d-datasets/)
